@@ -1,7 +1,7 @@
 ---
 title: "Is TPE Toxic? Silicone vs TPE: Body-Safe Materials 101"
 date: 2026-10-19T06:00:00-04:00
-lastmod: 2026-11-21T06:40:00-05:00
+lastmod: 2026-11-30T10:18:00-05:00
 slug: "body-safe-materials-101"
 author: "The Velvet Notes Editorial"
 categories: ["Guides"]
@@ -22,7 +22,7 @@ She clicked back to the details, looking for a material list instead of another 
 
 ## Quick answer
 
-> Start with a clearly stated material and cleaning instructions for the exact item. 100% silicone and silicone blends are not interchangeable labels. TPE may be porous and needs particular care. “Body-safe,” “premium” and “soft” are not substitutes for product-specific evidence. If you cannot confirm the material or suitable care, pause rather than guess.
+> **Is TPE toxic or safe for a sex toy? The TPE label alone cannot establish either.** Check the exact item's material specification, testing evidence and care instructions; do not treat “body-safe” as a test result. TPE and TPR may be porous, and silicone blends are not interchangeable with 100% silicone. Before buying a TPE stroker or mini torso doll, check how it must be cleaned, dried and stored; our [cleaning and storage guide](/guides/how-to-clean-and-store-your-toys/) explains what to check. If the seller cannot confirm the material or suitable care, pause rather than guess.
 
 **Shopping now?** Each SinDept collection opens with a quick comparison table; check the material line on the product page itself before you buy, and ask us if it isn't stated: [vibrators for women](https://sindept.com/product-category/womens-pleasure/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=body-safe-materials-101-cat-women), [male strokers](https://sindept.com/product-category/mens-pleasure/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=body-safe-materials-101-cat-men), [torso dolls](https://sindept.com/product-category/realistic-dolls/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=body-safe-materials-101-cat-dolls) and [anal toys](https://sindept.com/product-category/anal-pleasure/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1121-materials-cat-anal). One silicone example to compare: the [Cat-Shaped Clitoral Suction Toy](https://sindept.com/products/cat-shaped-clitoral-suction-toy-7-modes/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=body-safe-materials-101&utm_content=top) (silicone contact surface, rechargeable, IPX7).
 
