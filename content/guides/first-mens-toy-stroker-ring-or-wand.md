@@ -55,6 +55,8 @@ The couples' ring in the comparison below lists ten vibration modes, silicone, a
 
 If you have a condition affecting circulation or sensation, ask a clinician whether a constriction product is appropriate before using one.
 
+Also weighing a vacuum pump? Our answer to [do penis pumps work](/ask/do-penis-pumps-work-expectations-and-safety/) covers realistic expectations, how to approach the controls and who should get medical advice first.
+
 ## A wand: a different purpose, not an upgrade
 
 A cordless body massager can be a sensible choice for broad external massage. The model below has a flexible silicone head, ten massage patterns, four speeds, a textured grip and USB charging. Its listed body areas are shoulders, back, arms and legs.
