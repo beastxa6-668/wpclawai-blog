@@ -1,7 +1,7 @@
 ---
 title: "Is TPE Toxic? Silicone vs TPE: Body-Safe Materials 101"
 date: 2026-10-19T06:00:00-04:00
-lastmod: 2026-11-30T10:18:00-05:00
+lastmod: 2026-12-03T01:25:00-05:00
 slug: "body-safe-materials-101"
 author: "The Velvet Notes Editorial"
 categories: ["Guides"]
@@ -62,7 +62,27 @@ Short answer: "TPE" alone doesn't tell you either way. TPE (thermoplastic elasto
 
 TPE shows up most in [strokers and sleeves](https://sindept.com/product-category/mens-pleasure/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=body-safe-materials-101-tpe-men) and [torso dolls](https://sindept.com/product-category/realistic-dolls/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=body-safe-materials-101-tpe-dolls). Two examples that state TPE on the listing: the [closed-end textured stroker](https://sindept.com/products/closed-end-textured-male-masturbator/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1121-materials-tpe-stroker) and the [mini torso doll](https://sindept.com/products/mini-female-torso-sex-doll-giant-breasts-3-channels/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1121-materials-tpe-minitorso). If a listing doesn't name its material, ask before you buy and apply the steps above.
 
+### Is TPE body safe?
+
+It can be used on the body, but "body safe" on a TPE listing is the seller's claim, not a test result. Treat TPE as porous: keep it to one person or use a condom, clean it after every use, dry it fully and replace it when the surface changes. For internal or shared use, 100% silicone is the safer default.
+
+### Is TPE latex free?
+
+TPE is a synthetic plastic, not natural rubber latex, which is why it's often sold as a latex-free option. If you have a latex allergy, still check the full material list for coatings or mixed parts, and ask the seller when it isn't stated.
+
+### TPE vs TPR vs silicone: what's the difference?
+
+| | TPE | TPR | 100% silicone |
+|---|---|---|---|
+| What it is | Family of soft, rubbery plastics | A type of TPE (thermoplastic rubber) | Silicone polymer, not a plastic blend |
+| Porous? | Treated as porous | Treated as porous | Nonporous |
+| Typical feel | Softer, more "skin-like" | Similar to TPE | Smooth and silky, holds its shape |
+| Sharing | One person, or use a condom | Same as TPE | Clean between uses; new condom when switching partners |
+| Lube | Water-based | Water-based | Water-based (silicone lube only if the maker allows it) |
+
 **Searchers also ask:** *What is TPE silicone?* There isn't such a thing; TPE and silicone are separate materials, and "TPE silicone" usually means a listing that's mixing up the two. *TPR vs silicone?* TPR is a type of TPE, so the same porous-versus-nonporous difference applies.
+
+**Choosing between them?** If you want the realistic feel of TPE, the [closed-end textured stroker](https://sindept.com/products/closed-end-textured-male-masturbator/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1202-materials-tpe-compare) (soft TPE, no batteries) is a low-cost way to try it; if you'd rather have nonporous silicone, compare the [vibrators for women](https://sindept.com/product-category/womens-pleasure/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1202-materials-silicone-compare) collection and check the material line on each product page.
 
 ## Can I boil it, soak it or put it in the dishwasher?
 
