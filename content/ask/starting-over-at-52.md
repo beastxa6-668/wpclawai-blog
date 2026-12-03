@@ -85,7 +85,7 @@ Our guide to [bringing up trying something new](/relationships/how-to-bring-up-t
 
 ## If I eventually want a toy, what should I compare?
 
-Start with the type of contact you want, accessible controls, care instructions and the amount you're comfortable spending. Read our [first-vibrator guide](/guides/how-to-choose-your-first-vibrator/) before narrowing the choices.
+Start with the type of contact you want, accessible controls, care instructions and the amount you're comfortable spending. Read our [first-vibrator guide](/guides/how-to-choose-your-first-vibrator/) before narrowing the choices. For a fictional take on relearning your own preferences after a breakup, see [Learning What I Like at 35](/stories/learning-what-i-like-at-35/).
 
 For one concrete comparison, the [Peristaltic G-Spot Wand](https://sindept.com/products/peristaltic-g-spot-wand-10-modes/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=starting-over-at-52) is **$29.99** and has a curved, ridged silicone shaft, peristaltic movement, vibration, ten modes and rechargeable operation. That is a specific design to consider if those features interest you, not a required starting point. Its care instructions say to clean before and after use, dry fully before storage and keep it off while charging.
 

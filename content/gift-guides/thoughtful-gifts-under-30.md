@@ -32,7 +32,7 @@ Ask: “Would you enjoy an intimate gift, and would you rather choose it yoursel
 
 If you'd prefer a surprise, agree on the type, spending limit and anything to avoid. A small handwritten note or choosing the wrapping can provide the surprise without making the product a guess.
 
-For help finding the words, see [how to bring up trying something new](/relationships/how-to-bring-up-trying-something-new/).
+For help finding the words, see [how to bring up trying something new](/relationships/how-to-bring-up-trying-something-new/). Need more ideas sorted by need? Our [eight-pick gift shortlist](/gift-guides/black-friday-gift-shortlist-eight-picks-by-need/) covers first-timers, couples and gifts for him.
 
 ## 1. For someone who asked for body massage: $29.99
 
