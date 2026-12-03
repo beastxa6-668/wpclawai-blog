@@ -92,6 +92,6 @@ That's all. Small steps. Biscuit approves.
 
 {{< sindept_card title="Automatic Male Masturbator with 7 Vibration & 3 Suction Modes" price="$32.99" url="https://sindept.com/products/automatic-male-masturbator-7-vibration-3-suction-modes/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=forty-one-and-still-hiding-the-box" note="7 vibration and 3 suction modes, a soft 3D textured TPE sleeve, one-button control and a fully detachable design for cleaning." image="https://sindept.com/wp-content/uploads/2026/10/e7ef1d4646fbed811ada9b55d5c82b71.webp" content="hero" button="Get the one from the story →" >}}
 
-Wondering what TPE actually means? Our [materials guide]({{< relref "/guides/body-safe-materials-101.md" >}}) explains it.
+Wondering what TPE actually means? Our [materials guide]({{< relref "/guides/body-safe-materials-101.md" >}}) explains it. How Theo got here: [The Purchase I Almost Deleted From My Cart]({{< relref "/stories/the-cart-theo-closed/index.md" >}}).
 
 <p class="story-disclaimer">Characters and events are fictional.</p>

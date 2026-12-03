@@ -130,6 +130,6 @@ She laughed so hard the bed shook.
 
 {{< sindept_card title="Vibrating Dual Cock Ring with 9 Modes – Longer, Stronger, More Intense" price="$14.99" url="https://sindept.com/products/vibrating-dual-cock-ring-9-modes-longer-stronger-more/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=marcus-makes-a-spreadsheet" note="Nine vibration modes, a soft and stretchy dual-ring design, premium silicone + ABS and a one-touch power button. 3.54 × 2.2 inches." image="https://sindept.com/wp-content/uploads/2026/10/ddf0dedfd1a16dd14af04622964eccbd.webp" content="hero" button="Get the one from the story →" >}}
 
-Another nervous gift-giver: [The Gift I Was Too Nervous to Give]({{< relref "/stories/the-gift-i-was-too-nervous-to-give.md" >}}).
+Another nervous gift-giver: [The Gift I Was Too Nervous to Give]({{< relref "/stories/the-gift-i-was-too-nervous-to-give.md" >}}). What Marcus did next: [Can a Gift Wait? Marcus and the List on the Fridge]({{< relref "/stories/the-gift-that-could-wait.md" >}}).
 
 <p class="story-disclaimer">Characters and events are fictional.</p>

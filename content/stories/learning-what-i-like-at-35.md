@@ -133,7 +133,7 @@ But when somebody asks what I like, I try not to answer before I've checked.
 {{< sindept_card title="Rose-Inspired Dual Contour Massager" price="$44.99" url="https://sindept.com/products/rose-dual-flapping-g-spot-clitoral-vibrator/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=learning-what-i-like-at-35" note="Silicone; 10 patterns; heating function; magnetic charging; IPX6 water resistance." image="https://sindept.com/wp-content/uploads/2026/10/417987b5acae4fb8758a9731adddbcf0.webp" content="more" >}}
 {{< /sindept_recommendations >}}
 
-Our [first-time guide](/guides/how-to-choose-your-first-vibrator/) explains how to compare styles at your own pace.
+Our [first-time guide](/guides/how-to-choose-your-first-vibrator/) explains how to compare styles at your own pace. Rediscovering intimacy after a breakup later in life? Read [Starting Over at 52](/ask/starting-over-at-52/).
 
 [Read the late-night version on SinDept (18+)](https://sindept.com/stories/printer-ink/).
 
