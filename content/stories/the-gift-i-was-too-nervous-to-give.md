@@ -83,6 +83,6 @@ If there is a box sitting in your bedside drawer—or in your online shopping ca
 {{< sindept_card title="Dual-Loop Vibrating Ring – 9 Modes" price="$14.99" url="https://sindept.com/products/vibrating-dual-cock-ring-9-modes-longer-stronger-more/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=the-gift-i-was-too-nervous-to-give" image="https://sindept.com/wp-content/uploads/2026/10/ddf0dedfd1a16dd14af04622964eccbd.webp" note="Silicone and ABS construction, nine vibration modes, a flexible dual-ring design, and one-touch control." content="more" >}}
 {{< /sindept_recommendations >}}
 
-For a practical starting point, read our [first-vibrator guide](/guides/how-to-choose-your-first-vibrator/). Another couple finding time for each other: [Date Night After the Baby](/stories/date-night-after-the-baby/).
+For a practical starting point, read our [first-vibrator guide](/guides/how-to-choose-your-first-vibrator/). Another couple finding time for each other: [Date Night After the Baby](/stories/date-night-after-the-baby/). More stories about hesitating before a purchase: [The Purchase I Almost Deleted From My Cart](/stories/the-cart-theo-closed/) and [Can a Gift Wait?](/stories/the-gift-that-could-wait/)
 
 <p class="story-disclaimer">Characters and events are fictional.</p>
