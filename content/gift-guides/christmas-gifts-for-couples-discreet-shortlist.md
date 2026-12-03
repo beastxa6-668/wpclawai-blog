@@ -1,6 +1,7 @@
 ---
 title: "Christmas Gifts for Couples: Choose the Controls Before the Surprise"
 date: 2026-11-20T06:00:00-05:00
+lastmod: 2026-12-03T01:45:00-05:00
 author: "The Velvet Notes Editorial"
 categories: ["Gift Guides"]
 tags: ["Christmas", "Couples", "Gifts", "Beginners"]
@@ -45,6 +46,23 @@ The couples ring lists app control, but “app-controlled” alone does not esta
 ## What should I ask about app privacy?
 
 Check whether the app requires an account, which permissions it requests and how partner access is granted and revoked. Agree who controls the device and how either person can end a session. For a recipient who prefers fewer connected features, compare a local remote or ordinary device controls instead.
+
+## Are there Christmas gifts for couples under $50?
+
+Yes. All three options above have item prices under $50 (checked December 3, 2026): the couples ring with lip stimulator is $29.99, the cordless wand is $29.99 and the remote rotating vibrator is $33.99. Shipping and any applicable tax are extra, so if $50 is your delivered limit, check the total at checkout.
+
+## What are romantic stocking stuffers for a wife or partner?
+
+A stocking stuffer works best when it's small, private and something your partner has already said they'd like. Pocket-size options with item prices under $30:
+
+| Idea | Item price | Why it fits a stocking |
+|---|---|---|
+| [Crimson Bloom rose tongue vibrator](https://sindept.com/products/crimson-bloom-rose-tongue-vibrator/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-christmas-stocking-rose) | $19.99 | Compact rose design that looks decorative in the box |
+| [Cat-shaped clitoral suction toy](https://sindept.com/products/cat-shaped-clitoral-suction-toy-7-modes/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-christmas-stocking-cat) | $29.99 | Small silicone shape, rechargeable, IPX7 |
+| [Dual vibrating ring](https://sindept.com/products/vibrating-dual-cock-ring-9-modes-longer-stronger-more/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-christmas-stocking-ring) | $14.99 | A low-cost couples option for him to wear |
+| [Pink beginner bondage kit](https://sindept.com/products/pink-bdsm-bondage-set-8-piece-restraint-kit/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-christmas-stocking-kit) | $11.99 | Padded cuffs for couples who've talked about trying light restraint |
+
+If you're not sure the surprise is welcome, put a handwritten card in the stocking instead ("one gift of your choice, chosen together") and shop for it side by side. For more budget picks, see [thoughtful gifts under $30](/gift-guides/thoughtful-gifts-under-30/).
 
 ## When should I order for Christmas delivery?
 
