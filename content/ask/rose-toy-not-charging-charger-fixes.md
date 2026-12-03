@@ -38,7 +38,7 @@ No. "Rose toy charger" describes a look, not a standard. Before buying a replace
 2. Look at the connection type: two flat metal dots for a magnetic cable, a round pin, a charging base or a USB-C port.
 3. Ask the original seller which cable fits, and send a clear photo of the contacts if you can.
 
-Some toys now use an ordinary USB-C port. SinDept's [Velvet Kiss 3-in-1 tongue vibrator](https://sindept.com/products/velvet-kiss-3-in-1-tongue-vibrator/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-rose-charging-usbc) lists USB-C charging (about one hour for up to 50 minutes of use), so a standard cable works if the original goes missing.
+Some toys now use an ordinary USB-C port. SinDept's [Velvet Kiss 3-in-1 tongue vibrator](https://sindept.com/products/velvet-kiss-3-in-1-tongue-vibrator/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-rose-charging-usbc) lists USB-C charging (about one hour for up to 50 minutes of use). If the original cable goes missing, check the manual for the recommended cable and power source before swapping in another one.
 
 ## My rose toy charges but won't turn on
 
@@ -57,7 +57,7 @@ Stop charging and stop using the toy if it gets unusually hot, smells of burning
 
 ## Choosing a replacement rose toy
 
-If your old one has failed, compare the charging details as carefully as the shape. SinDept's [Crimson Bloom rose tongue vibrator](https://sindept.com/products/crimson-bloom-rose-tongue-vibrator/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-rose-charging-crimson) ($19.99) lists USB charging of about 55 minutes and IPX6 splash resistance. For a rose head with an internal curved shaft, the [rose dual flapping G-spot vibrator](https://sindept.com/products/rose-dual-flapping-g-spot-clitoral-vibrator/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-rose-charging-dual) ($44.99) uses magnetic charging. Prices were checked on December 3, 2026; see the product page for current details. You can also browse the [women's pleasure collection](https://sindept.com/product-category/womens-pleasure/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-rose-charging-category).
+If your old one has failed, compare the charging details as carefully as the shape. SinDept's [Crimson Bloom rose tongue vibrator](https://sindept.com/products/crimson-bloom-rose-tongue-vibrator/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-rose-charging-crimson) ($19.99) lists USB charging of about 1.5 hours for about 55 minutes of use, with IPX6 splash resistance. For a rose head with an internal curved shaft, the [rose dual flapping G-spot vibrator](https://sindept.com/products/rose-dual-flapping-g-spot-clitoral-vibrator/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-rose-charging-dual) ($44.99) uses magnetic charging. Prices were checked on December 3, 2026; see the product page for current details. You can also browse the [women's pleasure collection](https://sindept.com/product-category/womens-pleasure/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-rose-charging-category).
 
 For cleaning between uses, see our [body-safe materials guide](/guides/body-safe-materials-101/), and for first-time settings, [how to use a vibrator](/guides/how-to-use-a-vibrator-calm-first-time-guide/).
 
@@ -65,7 +65,7 @@ For cleaning between uses, see our [body-safe materials guide](/guides/body-safe
 
 ### How long does a rose toy take to charge?
 
-It depends on the model. The ones listed above state about 55 minutes to one hour; check your manual for yours.
+It depends on the model. The two listed above state about one hour (Velvet Kiss) and about 1.5 hours (Crimson Bloom); check your manual for yours.
 
 ### Can I charge it overnight?
 

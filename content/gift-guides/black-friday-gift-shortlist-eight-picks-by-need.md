@@ -24,7 +24,7 @@ That rule works for intimate gifts better than any sale banner does.
 
 ## Black Friday–Cyber Monday offer dates
 
-**Update, December 1, 2026:** this offer has ended and products are back at regular prices; the picks below still apply. Shopping for the holidays now? See our [Christmas gifts for couples](/gift-guides/christmas-gifts-for-couples-discreet-shortlist/) shortlist.
+**Update, December 2, 2026:** this offer has ended and products are back at regular prices; the picks below still apply. Shopping for the holidays now? See our [Christmas gifts for couples](/gift-guides/christmas-gifts-for-couples-discreet-shortlist/) shortlist.
 
 From **November 27 through November 30, 2026 (Eastern Time)**, use **BFCM15** for 15% off eligible non-sale products. The eight featured picks have scheduled sale prices instead; the code excludes already discounted products and cannot be combined with another coupon. BFCM15 is not active before November 27. Check [SinDept's current offer](https://sindept.com/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1124-bfcm-offer) and your checkout total before paying. Shipping charges and the free-shipping threshold are unchanged.
 

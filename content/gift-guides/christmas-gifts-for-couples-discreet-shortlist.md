@@ -53,14 +53,14 @@ Yes. All three options above have item prices under $50 (checked December 3, 202
 
 ## What are romantic stocking stuffers for a wife or partner?
 
-A stocking stuffer works best when it's small, private and something your partner has already said they'd like. Pocket-size options with item prices under $30:
+A stocking stuffer works best when it's small, private and something your partner has already said they'd like. Ideas with item prices under $30 (check each listing's size before deciding what goes in the stocking and what goes under the tree):
 
-| Idea | Item price | Why it fits a stocking |
+| Idea | Item price | Why it suits a small gift |
 |---|---|---|
-| [Crimson Bloom rose tongue vibrator](https://sindept.com/products/crimson-bloom-rose-tongue-vibrator/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-christmas-stocking-rose) | $19.99 | Compact rose design that looks decorative in the box |
-| [Cat-shaped clitoral suction toy](https://sindept.com/products/cat-shaped-clitoral-suction-toy-7-modes/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-christmas-stocking-cat) | $29.99 | Small silicone shape, rechargeable, IPX7 |
-| [Dual vibrating ring](https://sindept.com/products/vibrating-dual-cock-ring-9-modes-longer-stronger-more/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-christmas-stocking-ring) | $14.99 | A low-cost couples option for him to wear |
-| [Pink beginner bondage kit](https://sindept.com/products/pink-bdsm-bondage-set-8-piece-restraint-kit/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-christmas-stocking-kit) | $11.99 | Padded cuffs for couples who've talked about trying light restraint |
+| [Crimson Bloom rose tongue vibrator](https://sindept.com/products/crimson-bloom-rose-tongue-vibrator/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-christmas-stocking-rose) | $19.99 | Rose-shaped silicone design; USB rechargeable, IPX6 |
+| [Cat-shaped clitoral suction toy](https://sindept.com/products/cat-shaped-clitoral-suction-toy-7-modes/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-christmas-stocking-cat) | $29.99 | Listed as small; silicone, rechargeable, IPX7 |
+| [Dual vibrating ring](https://sindept.com/products/vibrating-dual-cock-ring-9-modes-longer-stronger-more/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-christmas-stocking-ring) | $14.99 | About 3.5 × 2.2 in; a low-cost couples option for him to wear |
+| [Pink beginner bondage kit](https://sindept.com/products/pink-bdsm-bondage-set-8-piece-restraint-kit/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1203-christmas-stocking-kit) | $11.99 | Eight pieces, so better under the tree; padded cuffs for couples who've talked about light restraint |
 
 If you're not sure the surprise is welcome, put a handwritten card in the stocking instead ("one gift of your choice, chosen together") and shop for it side by side. For more budget picks, see [thoughtful gifts under $30](/gift-guides/thoughtful-gifts-under-30/).
 
