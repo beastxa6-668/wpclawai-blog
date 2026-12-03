@@ -106,7 +106,7 @@ Those aren't invitations to improvise. Keep the item unused while you ask questi
 
 ## A silicone example to compare
 
-The [Cat-Shaped Clitoral Suction Toy](https://sindept.com/products/cat-shaped-clitoral-suction-toy-7-modes/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=body-safe-materials-101) has a silicone contact surface and seven air-pulse patterns. Its compact profile, rechargeable design and IPX7 rating are useful details to compare alongside the material. For help choosing a style, see our [first-vibrator guide](/guides/how-to-choose-your-first-vibrator/).
+The [Cat-Shaped Clitoral Suction Toy](https://sindept.com/products/cat-shaped-clitoral-suction-toy-7-modes/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=body-safe-materials-101) has a silicone contact surface and seven air-pulse patterns. Its compact profile, rechargeable design and IPX7 rating are useful details to compare alongside the material. For help choosing a style, see our [first-vibrator guide](/guides/how-to-choose-your-first-vibrator/); once you have one, [how to use a vibrator](/guides/how-to-use-a-vibrator-calm-first-time-guide/) walks through controls, comfort and care, and our [G-spot vibrator guide](/guides/g-spot-vibrators-shapes-settings-and-choosing/) compares curved shapes and settings.
 
 ## FAQ
 

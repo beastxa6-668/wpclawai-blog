@@ -26,7 +26,7 @@ An intimate gift should not carry an obligation to use it on Christmas night. Di
 | Handing a partner the controls in the same room | [Remote rotating G-spot and clitoral vibrator](https://sindept.com/products/remote-control-rotating-g-spot-clitoral-vibrator/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=christmas-gifts-for-couples-discreet-shortlist) | Liquid-silicone surface; ten vibration patterns and three rotation modes; wireless remote |
 | Broad body massage without a wearable design | [Cordless wand body massager](https://sindept.com/products/cordless-wand-body-massager-10-modes-4-speeds/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=christmas-gifts-for-couples-discreet-shortlist) | Broad silicone head; ten massage patterns; four speeds; USB charging |
 
-Working to a smaller budget? See our [thoughtful gifts under $30](/gift-guides/thoughtful-gifts-under-30/) for three ideas to choose together.
+Working to a smaller budget? See our [thoughtful gifts under $30](/gift-guides/thoughtful-gifts-under-30/) for three ideas to choose together, or our guide to [gifts for him and her](/gift-guides/black-friday-cyber-monday-gifts-for-him-and-her/) if you're buying for a wife or husband.
 
 ## Is an app-controlled ring a good choice for beginners?
 

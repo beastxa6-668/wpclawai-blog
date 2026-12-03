@@ -39,7 +39,7 @@ A [closed-end manual textured sleeve](https://sindept.com/products/closed-end-te
 | “I'd rather choose with you” | A shared browsing session | Which details do they want to compare themselves? |
 | “Not interested” | A different kind of gift | What would they genuinely enjoy receiving? |
 
-The most useful shortlist may have only two options. After agreeing on a type, [browse the Best Sellers collection](https://sindept.com/product-category/best-sellers/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1127-bestsellers-category&utm_content=more) with that preference in mind. Popularity is a browsing aid, not a substitute for knowing the recipient.
+The most useful shortlist may have only two options. After agreeing on a type, [browse the Best Sellers collection](https://sindept.com/product-category/best-sellers/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1127-bestsellers-category&utm_content=more) with that preference in mind. Popularity is a browsing aid, not a substitute for knowing the recipient. Buying for Christmas as a couple? Our [Christmas gifts for couples](/gift-guides/christmas-gifts-for-couples-discreet-shortlist/) shortlist compares remote and wearable options.
 
 ## How can I keep the delivery private?
 
