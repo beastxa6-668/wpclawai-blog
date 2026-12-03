@@ -48,7 +48,7 @@ Avoid using a toy on broken or irritated skin. Pain, bleeding or persistent numb
 
 ## Can I rinse it or use it in the bath?
 
-Check the individual device's water-resistance instructions. The cat-shaped suction toy above lists IPX7; that rating does not transfer to the wand simply because both recharge. Keep charging connections dry and follow the manufacturer's cleaning directions. Never use these rechargeable models while charging.
+Check the individual device's water-resistance instructions. The cat-shaped suction toy above lists IPX7; that rating does not transfer to the wand simply because both recharge. Keep charging connections dry and follow the manufacturer's cleaning directions. Never use these rechargeable models while charging. If a toy stops charging, see our [rose toy charging checks](/ask/rose-toy-not-charging-charger-fixes/); the same steps apply to most magnetic chargers.
 
 ## How should I clean and store it afterward?
 
