@@ -70,4 +70,4 @@ Choose the mechanism first. A manual stroker and an external wand serve differen
 
 ### What if an important detail is missing?
 
-Ask support@sindept.com before buying. A useful shortlist is one where the essential information is available, not one held together by assumptions. These products are intended for adults 18+.
+Use SinDept's [contact page](https://sindept.com/contact/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1212-store-alternatives-contact) to ask before buying. A useful shortlist is one where the essential information is available, not one held together by assumptions. These products are intended for adults 18+.
