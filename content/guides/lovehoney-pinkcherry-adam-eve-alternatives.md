@@ -13,6 +13,8 @@ summary: "A practical alternative-store checklist: choose the mechanism first, c
 
 This guide is published by the team behind SinDept and was drafted with AI assistance. It is not an independent store review, a hands-on performance test or a live comparison of every retailer's prices. Lovehoney, PinkCherry and Adam & Eve are mentioned to identify the shopping question; SinDept is not affiliated with or endorsed by them.
 
+For transparency about external directory applications and reciprocal links, see our [Partner & Resource Links](https://sindept.com/blog/partners/) page.
+
 ## What makes an alternative worth considering?
 
 A different shop is useful only if it meets your particular needs. A lower item price does not help if you choose the wrong stimulation type, discover an unexpected shipping charge or expect a return option that does not apply to an opened item.
