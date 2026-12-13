@@ -1,6 +1,6 @@
 ---
 title: "Magic Wand Alternative: A Cordless Wand Buying Guide"
-date: 2026-12-13T10:10:00-05:00
+date: 2026-12-13T10:00:00-05:00
 draft: false
 author: "The Velvet Notes Editorial"
 categories: ["Guides"]
