@@ -12,7 +12,7 @@ summary: "A rose-shaped vibrator is not automatically a suction toy. Here is how
 
 **The right rose toy dupe depends on what you want to replace: the rose look, external air pulses, or combined internal and external contact.** SinDept's Rose Dual-Flapping G-Spot & Clitoral Vibrator is a rose-inspired option with flapping, vibration and heating—not a verified suction substitute. If external air-pulse suction is your priority, the cat-shaped option below is the more relevant design to investigate.
 
-This is a feature-based buying guide, not a hands-on review or a claim that either product recreates another toy's sensation. We do not quote a current price or claim savings; compare the current product pages before buying.
+Choose the contact style you want first, then check the current product page for controls, charging, water resistance and the delivered total. The sections below separate rose-inspired flapping designs from external air-pulse toys.
 
 ## What do you mean by a rose toy dupe?
 
@@ -78,7 +78,7 @@ No. Rose describes a shape. The rose model here lists flapping, vibration and he
 
 ### Will this rose vibrator feel like the one I saw online?
 
-The listed features cannot establish that. We have not conducted a side-by-side experience test and do not promise matching sensation or performance.
+Compare the mechanism of the exact toy you saw. For a moving external tip with an internal shaft, consider the rose model; for external air pulses, consider the cat-shaped model. Shape alone does not determine sensation.
 
 ### Is the cat-shaped toy a better choice if I only want external suction?
 

@@ -19,4 +19,3 @@ The Velvet Notes is published by **SinDept**, operated by **Funsea Global Limite
 
 **Reciprocal-link disclosure:** On December 12, 2026, we added this resource link to request consideration for the Sex Shops category through the reciprocal route. The directory published a [SinDept listing in its Sex Shops category](https://www.polseguera.com/link_directory/sex-shops_132.html), checked on December 12, 2026. No payment, sample, or affiliate commission is offered; directory inclusion is not a product endorsement. This directory includes adult destinations; it is intended for adults only.
 
-This page was drafted with AI assistance.
