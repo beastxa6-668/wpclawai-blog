@@ -13,6 +13,12 @@ The Velvet Notes is published by **SinDept**, operated by **Funsea Global Limite
 
 **Reciprocal-link disclosure:** We have placed this link to apply for a directory listing. As of November 30, 2026, acceptance has not been confirmed. No payment, product sample, or affiliate commission is offered. External information may be dated; check authorship, publication dates, and current professional guidance before relying on health advice. External sites control their own content and privacy practices.
 
+## LustFind
+
+[LustFind](https://lustfind.com) maintains an adult website directory, including a Sex Shops & Toys section. Its site-submission page offers a free editorial review and listing in exchange for a link from the applicant's website.
+
+**Reciprocal-link disclosure:** On December 14, 2026, we added this link to request consideration for SinDept as an online adult-toy retailer. Editorial acceptance is pending. No payment, product sample, or affiliate commission is offered. This directory includes explicit adult destinations and is intended for adults only; external sites control their own content and privacy practices.
+
 ## Polseguera Link Directory
 
 [Polseguera Link Directory](https://www.polseguera.com/link_directory/index.php?idioma=English) organises websites by topic, including an adult Sex Shops category. Its [link-exchange instructions](https://www.polseguera.com/link_directory/link_exchange.php?idioma=English) offer reciprocal inclusion; payment is an alternative for applicants who do not link back.
