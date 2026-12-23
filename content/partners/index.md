@@ -19,6 +19,10 @@ The Velvet Notes is published by **SinDept**, operated by **Funsea Global Limite
 
 **Reciprocal-link disclosure:** On December 14, 2026, we added this link to request consideration for SinDept as an online adult-toy retailer. Editorial acceptance is pending. No payment, product sample, or affiliate commission is offered. This directory includes explicit adult destinations and is intended for adults only; external sites control their own content and privacy practices.
 
+## Night PornList
+
+[Night PornList](https://nightpornlist.com) is an external directory for adults. BestPornSites.eu requests this link as part of its directory submission process for the Online Sex Toys Shops category. The link is part of a reciprocal listing request, not an endorsement; no payment, product sample, or affiliate commission is offered.
+
 ## Polseguera Link Directory
 
 [Polseguera Link Directory](https://www.polseguera.com/link_directory/index.php?idioma=English) organises websites by topic, including an adult Sex Shops category. Its [link-exchange instructions](https://www.polseguera.com/link_directory/link_exchange.php?idioma=English) offer reciprocal inclusion; payment is an alternative for applicants who do not link back.
