@@ -84,6 +84,10 @@ Stop rather than forcing a fit or increasing power. Pain, bleeding, persistent i
 
 Comfort is not a test to pass. You can choose a different shape, an external option or no device at all.
 
+## A quick fit checklist before you order
+
+Before choosing a G-spot vibrator, write down the dimensions you are comfortable comparing: usable length, maximum width, and the shape of the tip. Then decide whether you want one movement or several independently controlled functions. A compact curved design can be easier to position and clean, while a multi-function model may make sense when you already know which movement you want to add. Check the product listing for charging details, water-resistance wording, and what the package includes rather than assuming two models use the same cable or can be washed in the same way. Finally, make sure the controls are reachable in the position you expect to use. A clear off button and a manageable grip are practical features that matter every time, not just on the first use.
+
 ## Frequently asked questions
 
 ### Is a G-spot vibrator the same thing as a body wand?
