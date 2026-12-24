@@ -128,7 +128,7 @@ No. A magnetic attachment that fits does not establish electrical compatibility.
 
 ### Does a rose shape prove the same manufacturer or material?
 
-No. Similar styling does not establish a shared manufacturer, identical material formulation or the same mechanism. Read the exact product description and care instructions. This guide does not claim that SinDept's products are made by, approved by or interchangeable with another brand.
+No. Similar styling does not establish a shared manufacturer, identical material formulation or the same mechanism. Read the exact product description and care instructions.
 
 ### How much do these rose toy alternatives cost?
 
