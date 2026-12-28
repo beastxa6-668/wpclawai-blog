@@ -1,7 +1,7 @@
 ---
 title: "Is TPE Toxic? Silicone vs TPE: Body-Safe Materials 101"
 date: 2026-10-19T06:00:00-04:00
-lastmod: 2026-12-03T01:25:00-05:00
+lastmod: 2026-12-28T05:00:00-05:00
 slug: "body-safe-materials-101"
 author: "The Velvet Notes Editorial"
 categories: ["Guides"]
@@ -88,7 +88,11 @@ TPE is a synthetic plastic, not natural rubber latex, which is why it's often so
 
 Not unless the instructions for that exact product say you can. A material's general properties don't tell you what a motor, adhesive, seam or charging connection can tolerate.
 
-A water-resistance rating is also not a sterilization instruction. Don't turn “water-resistant” into “safe to leave underwater,” and don't transfer one item's IPX7 rating to another product in the same collection.
+### Does a water-resistance rating cover the remote, too?
+
+Check which part the rating names. In the [three-piece training set with two silicone trainers](https://sindept.com/products/3pcs-vibrating-anal-plug-training-set-remote-control/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1228-materials-set&utm_content=inline), the IPX7 rating applies to the plug bodies only. The handheld remote has its own button battery. Keep it out of the wash. If you're comparing sets, look for separate care instructions for the pieces you can rinse and the controls you need to keep dry.
+
+A water-resistance rating doesn't tell you whether you can boil or sterilize a product. It doesn't apply to every item in the same collection, either.
 
 [NHS sexual-health guidance](https://www.sexualhealthsthelens.nhs.uk/adult---pleasure) recommends cleaning before and after use, with attention to joins, buttons and battery compartments. Follow the specific care instructions, let the item dry fully, and store it separately as directed. If the surface becomes damaged, sticky, cracked or difficult to clean, stop using it and check with the manufacturer rather than trying to cover the problem with a stronger cleaner.
 

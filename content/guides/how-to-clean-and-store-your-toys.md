@@ -1,6 +1,7 @@
 ---
 title: "How to Clean and Store Your Toys"
 date: 2026-10-26T06:00:00-04:00
+lastmod: 2026-12-28T05:00:00-05:00
 slug: "how-to-clean-and-store-your-toys"
 author: "The Velvet Notes Editorial"
 categories: ["Guides"]
@@ -64,7 +65,11 @@ Maya's cat-shaped toy is a silicone air-pulse toy rated IPX7; she followed its o
 
 The cat-shaped toy's care instructions say to store it separately in a cool, dry place. Separate clean pouches also keep items from rubbing against each other and help keep lint and dust off.
 
-Keep the storage spot cool and dry. A windowsill or the top of a radiator is not cool and dry. Soft TPE items such as [torso dolls](https://sindept.com/product-category/realistic-dolls/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1121-cleaning-cat-dolls&utm_content=inline) need the most care here: dry every channel fully and keep them away from heat and dark fabrics.
+### Will a weighted TPE torso fit in a drawer?
+
+Measure the inside of the drawer, including the opening. The [3.2 kg male lower torso](https://sindept.com/products/realistic-male-lower-torso-sex-doll-penis/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1228-storage-torso&utm_content=inline), for example, has a body about 25 × 26.5 × 8 cm. The 8 cm figure describes the body alone. Leave room for the bendable part rather than folding it sharply to close the drawer. Check that you can comfortably lift the weight back out, too.
+
+For this model, wash the creases and base with warm water and mild soap, pat dry and let it air-dry fully. Store it away from sunlight, sharp objects and dark fabrics that could transfer dye. When comparing [other TPE torso sizes](https://sindept.com/product-category/realistic-dolls/?utm_source=velvetnotes&utm_medium=blog&utm_campaign=1121-cleaning-cat-dolls&utm_content=inline), allow space for drying as well as storage.
 
 ## Signs it's time to replace it
 
