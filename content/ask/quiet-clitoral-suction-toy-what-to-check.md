@@ -29,4 +29,10 @@ A simple stop action is more useful than a long list of patterns if you share sp
 
 Leave room for the cable when you choose a storage pouch. If replacing the cable matters to you, check whether the seller offers replacement parts for that exact model. An item that is easy to pack can still be inconvenient if you have to charge it in a common space. Plan where it will live, where it will charge and where you can let it dry after cleaning. These three places need not be the same.
 
+## What should I ask before ordering?
+
+Ask for the exact model name, the listed material, the charging method and the care instructions. If the listing says “quiet,” ask whether that description refers to the motor at a particular setting or distance; it should not be treated as a promise that another person will hear nothing. For a discreet purchase, check the retailer’s outer-package wording and the delivery and return pages separately. Packaging information answers what may appear on the parcel, while a return policy answers whether an opened item can come back. Those are different questions.
+
+Also check how the first setting starts. A beginner-friendly control layout should let you stop quickly and return to a low setting without guessing which button is active. If a listing gives only a pattern count, that is not the same as a measured intensity range, a runtime or a decibel result. Keep a short checklist and compare two exact listings on the same points rather than choosing from a vague “powerful” label.
+
 Pick the product with the clearest answers for your situation. If sound matters more than anything else and the seller cannot describe it, compare another listing before you buy.
