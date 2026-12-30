@@ -16,6 +16,8 @@ Choose the contact style you want first, then check the current product page for
 
 **Quick answer:** a rose-shaped alternative is not automatically a suction match. Use the Cat-Shaped Clitoral Suction Toy when the named mechanism you want is external air-pulse suction; use the rose dual-flapping or rose tongue option when the moving external contact is the feature you want to compare. Check each listing's material, care instructions and current price before ordering.
 
+For a faster shortlist, write down the one feature you want to preserve and the one feature you are willing to change. A rose-inspired shape may matter for storage or appearance, while the mechanism determines the type of contact. Then compare the exact product pages for material, charging, water resistance, cleaning and returns. Keep current prices separate from the feature comparison because delivery costs and store policies can change. This approach helps you choose a model that fits your routine instead of choosing by shape alone.
+
 ## What do you mean by a rose toy dupe?
 
 Write down the one feature you would miss if it were absent. A flower-shaped body, an external opening and a moving contact tip are not interchangeable features. A photograph may help you recognize a style, but the listed mechanism tells you more about whether it belongs on your shortlist.
