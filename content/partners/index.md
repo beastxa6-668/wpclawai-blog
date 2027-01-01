@@ -32,7 +32,8 @@ The Velvet Notes is published by **SinDept**, operated by **Funsea Global Limite
 ## Additional directory applications
 
 - [AdultList](https://adultlist.com/) — free editorial listing consideration for adult websites; the site asks applicants to place a reciprocal link before submission.
-- [Adult Sites MENU](https://www.adultsitesmenu.com/) — free adult-directory consideration; its submission page asks for a reciprocal URL.
+- [Adult Sites MENU](https://www.adultsitesmenu.com/) — its free link-exchange form accepts adult retail stores and asks for a reciprocal URL.
+- [ThePornLinks.com](https://thepornlinks.com/) — its Sexshop Sites directory reviews online adult stores. This link supports a request for consideration through the reciprocal route.
 - [Pornpander](https://pornpander.com/) — free partner submission form for adult sites; its form asks where the Pornpander link is placed.
 
 These links are reciprocal-listing disclosures for applications, not product reviews or endorsements. No payment, sample, or affiliate commission is offered. The linked directories are intended for adults only.
